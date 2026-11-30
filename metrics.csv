@@ -1,0 +1,6 @@
+metric,value
+true_positive,167
+true_negative,72
+false_positive,0
+false_negative,1
+mae_days_detected_relapses,0.688622754491018
